@@ -1,0 +1,6 @@
+{
+  "name": "Zenrixa Hero",
+  "description": "A clean, modern hero section for Zenrixa featuring a polished navbar, bold headline, and interactive service inquiry selectors on a pure white background.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
